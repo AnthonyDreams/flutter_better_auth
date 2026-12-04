@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'full_organization.dart';
@@ -9,6 +9,7 @@ part of 'full_organization.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $FullOrganizationCopyWith<FullOrganization> get copyWith => _$FullOrganizationCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FullOrganization&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.members, members)&&const DeepCollectionEquality().equals(other.invitations, invitations)&&(identical(other.logo, logo) || other.logo == logo)&&const DeepCollectionEquality().equals(other.metadata, metadata));
+  final _this = this as FullOrganization;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FullOrganization&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.slug, _this.slug) || other.slug == _this.slug)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.members, _this.members)&&const DeepCollectionEquality().equals(other.invitations, _this.invitations)&&(identical(other.logo, _this.logo) || other.logo == _this.logo)&&const DeepCollectionEquality().equals(other.metadata, _this.metadata));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,slug,createdAt,const DeepCollectionEquality().hash(members),const DeepCollectionEquality().hash(invitations),logo,const DeepCollectionEquality().hash(metadata));
+int get hashCode {
+  final _this = this as FullOrganization;
+  return Object.hash(runtimeType,_this.id,_this.name,_this.slug,_this.createdAt,const DeepCollectionEquality().hash(_this.members),const DeepCollectionEquality().hash(_this.invitations),_this.logo,const DeepCollectionEquality().hash(_this.metadata));
+}
 
 @override
 String toString() {
-  return 'FullOrganization(id: $id, name: $name, slug: $slug, createdAt: $createdAt, members: $members, invitations: $invitations, logo: $logo, metadata: $metadata)';
+  final _this = this as FullOrganization;
+  return 'FullOrganization(id: ${_this.id}, name: ${_this.name}, slug: ${_this.slug}, createdAt: ${_this.createdAt}, members: ${_this.members}, invitations: ${_this.invitations}, logo: ${_this.logo}, metadata: ${_this.metadata})';
 }
 
 
@@ -66,7 +72,7 @@ class _$FullOrganizationCopyWithImpl<$Res>
 /// Create a copy of FullOrganization
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = freezed,Object? name = null,Object? slug = null,Object? createdAt = null,Object? members = null,Object? invitations = null,Object? logo = freezed,Object? metadata = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FullOrganization(
 id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,slug: null == slug ? _self.slug : slug // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.id,_that.name,_that.slug,_that.createdAt,_that.members,_th
 @JsonSerializable()
 
 class _FullOrganization implements FullOrganization {
-  const _FullOrganization({this.id, required this.name, required this.slug, required this.createdAt, required final  List<Member> members, required final  List<Invitation> invitations, this.logo, this.metadata}): _members = members,_invitations = invitations;
+  const _FullOrganization({this.id, required this.name, required this.slug, required this.createdAt, required  List<Member> members, required  List<Invitation> invitations, this.logo, this.metadata}): _members = members,_invitations = invitations;
   factory _FullOrganization.fromJson(Map<String, dynamic> json) => _$FullOrganizationFromJson(json);
 
 @override final  String? id;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FullOrganization&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._members, _members)&&const DeepCollectionEquality().equals(other._invitations, _invitations)&&(identical(other.logo, logo) || other.logo == logo)&&const DeepCollectionEquality().equals(other.metadata, metadata));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FullOrganization&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.members, _members)&&const DeepCollectionEquality().equals(other.invitations, _invitations)&&(identical(other.logo, logo) || other.logo == logo)&&const DeepCollectionEquality().equals(other.metadata, metadata));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,slug,createdAt,const DeepCollectionEquality().hash(_members),const DeepCollectionEquality().hash(_invitations),logo,const DeepCollectionEquality().hash(metadata));
+int get hashCode {
+    return Object.hash(runtimeType,id,name,slug,createdAt,const DeepCollectionEquality().hash(_members),const DeepCollectionEquality().hash(_invitations),logo,const DeepCollectionEquality().hash(metadata));
+}
 
 @override
 String toString() {
-  return 'FullOrganization(id: $id, name: $name, slug: $slug, createdAt: $createdAt, members: $members, invitations: $invitations, logo: $logo, metadata: $metadata)';
+    return 'FullOrganization(id: $id, name: $name, slug: $slug, createdAt: $createdAt, members: $members, invitations: $invitations, logo: $logo, metadata: $metadata)';
 }
 
 

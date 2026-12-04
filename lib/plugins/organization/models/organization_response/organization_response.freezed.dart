@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'organization_response.dart';
@@ -9,6 +9,7 @@ part of 'organization_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $OrganizationResponseCopyWith<OrganizationResponse> get copyWith => _$Organizati
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is OrganizationResponse&&(identical(other.organization, organization) || other.organization == organization));
+  final _this = this as OrganizationResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is OrganizationResponse&&(identical(other.organization, _this.organization) || other.organization == _this.organization));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,organization);
+int get hashCode {
+  final _this = this as OrganizationResponse;
+  return Object.hash(runtimeType,_this.organization);
+}
 
 @override
 String toString() {
-  return 'OrganizationResponse(organization: $organization)';
+  final _this = this as OrganizationResponse;
+  return 'OrganizationResponse(organization: ${_this.organization})';
 }
 
 
@@ -66,7 +72,7 @@ class _$OrganizationResponseCopyWithImpl<$Res>
 /// Create a copy of OrganizationResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? organization = null,}) {
-  return _then(_self.copyWith(
+  return _then(OrganizationResponse(
 organization: null == organization ? _self.organization : organization // ignore: cast_nullable_to_non_nullable
 as Organization,
   ));
@@ -236,16 +242,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _OrganizationResponse&&(identical(other.organization, organization) || other.organization == organization));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _OrganizationResponse&&(identical(other.organization, organization) || other.organization == organization));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,organization);
+int get hashCode {
+    return Object.hash(runtimeType,organization);
+}
 
 @override
 String toString() {
-  return 'OrganizationResponse(organization: $organization)';
+    return 'OrganizationResponse(organization: $organization)';
 }
 
 

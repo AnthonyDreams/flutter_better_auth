@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'members_response.dart';
@@ -9,6 +9,7 @@ part of 'members_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $MembersResponseCopyWith<MembersResponse> get copyWith => _$MembersResponseCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MembersResponse&&const DeepCollectionEquality().equals(other.members, members));
+  final _this = this as MembersResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MembersResponse&&const DeepCollectionEquality().equals(other.members, _this.members));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(members));
+int get hashCode {
+  final _this = this as MembersResponse;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.members));
+}
 
 @override
 String toString() {
-  return 'MembersResponse(members: $members)';
+  final _this = this as MembersResponse;
+  return 'MembersResponse(members: ${_this.members})';
 }
 
 
@@ -66,7 +72,7 @@ class _$MembersResponseCopyWithImpl<$Res>
 /// Create a copy of MembersResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? members = null,}) {
-  return _then(_self.copyWith(
+  return _then(MembersResponse(
 members: null == members ? _self.members : members // ignore: cast_nullable_to_non_nullable
 as List<Member>,
   ));
@@ -209,7 +215,7 @@ return $default(_that.members);case _:
 @JsonSerializable()
 
 class _MembersResponse implements MembersResponse {
-  const _MembersResponse({required final  List<Member> members}): _members = members;
+  const _MembersResponse({required  List<Member> members}): _members = members;
   factory _MembersResponse.fromJson(Map<String, dynamic> json) => _$MembersResponseFromJson(json);
 
  final  List<Member> _members;
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MembersResponse&&const DeepCollectionEquality().equals(other._members, _members));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MembersResponse&&const DeepCollectionEquality().equals(other.members, _members));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_members));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_members));
+}
 
 @override
 String toString() {
-  return 'MembersResponse(members: $members)';
+    return 'MembersResponse(members: $members)';
 }
 
 

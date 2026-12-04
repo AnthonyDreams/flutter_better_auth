@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'full_organization_response.dart';
@@ -9,6 +9,7 @@ part of 'full_organization_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $FullOrganizationResponseCopyWith<FullOrganizationResponse> get copyWith => _$Fu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FullOrganizationResponse&&(identical(other.organization, organization) || other.organization == organization));
+  final _this = this as FullOrganizationResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FullOrganizationResponse&&(identical(other.organization, _this.organization) || other.organization == _this.organization));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,organization);
+int get hashCode {
+  final _this = this as FullOrganizationResponse;
+  return Object.hash(runtimeType,_this.organization);
+}
 
 @override
 String toString() {
-  return 'FullOrganizationResponse(organization: $organization)';
+  final _this = this as FullOrganizationResponse;
+  return 'FullOrganizationResponse(organization: ${_this.organization})';
 }
 
 
@@ -63,7 +69,7 @@ class _$FullOrganizationResponseCopyWithImpl<$Res>
 /// Create a copy of FullOrganizationResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? organization = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FullOrganizationResponse(
 organization: freezed == organization ? _self.organization : organization // ignore: cast_nullable_to_non_nullable
 as FullOrganization?,
   ));
@@ -233,16 +239,18 @@ _$FullOrganizationResponseCopyWith<_FullOrganizationResponse> get copyWith => __
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FullOrganizationResponse&&(identical(other.organization, organization) || other.organization == organization));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FullOrganizationResponse&&(identical(other.organization, organization) || other.organization == organization));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,organization);
+int get hashCode {
+    return Object.hash(runtimeType,organization);
+}
 
 @override
 String toString() {
-  return 'FullOrganizationResponse(organization: $organization)';
+    return 'FullOrganizationResponse(organization: $organization)';
 }
 
 

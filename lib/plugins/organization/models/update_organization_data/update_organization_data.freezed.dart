@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'update_organization_data.dart';
@@ -9,6 +9,7 @@ part of 'update_organization_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UpdateOrganizationDataCopyWith<UpdateOrganizationData> get copyWith => _$Update
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateOrganizationData&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.logo, logo) || other.logo == logo)&&const DeepCollectionEquality().equals(other.metadata, metadata));
+  final _this = this as UpdateOrganizationData;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateOrganizationData&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.slug, _this.slug) || other.slug == _this.slug)&&(identical(other.logo, _this.logo) || other.logo == _this.logo)&&const DeepCollectionEquality().equals(other.metadata, _this.metadata));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,slug,logo,const DeepCollectionEquality().hash(metadata));
+int get hashCode {
+  final _this = this as UpdateOrganizationData;
+  return Object.hash(runtimeType,_this.name,_this.slug,_this.logo,const DeepCollectionEquality().hash(_this.metadata));
+}
 
 @override
 String toString() {
-  return 'UpdateOrganizationData(name: $name, slug: $slug, logo: $logo, metadata: $metadata)';
+  final _this = this as UpdateOrganizationData;
+  return 'UpdateOrganizationData(name: ${_this.name}, slug: ${_this.slug}, logo: ${_this.logo}, metadata: ${_this.metadata})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UpdateOrganizationDataCopyWithImpl<$Res>
 /// Create a copy of UpdateOrganizationData
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? name = freezed,Object? slug = freezed,Object? logo = freezed,Object? metadata = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UpdateOrganizationData(
 name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String?,slug: freezed == slug ? _self.slug : slug // ignore: cast_nullable_to_non_nullable
 as String?,logo: freezed == logo ? _self.logo : logo // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.name,_that.slug,_that.logo,_that.metadata);case _:
 @JsonSerializable()
 
 class _UpdateOrganizationData extends UpdateOrganizationData {
-  const _UpdateOrganizationData({this.name, this.slug, this.logo, final  Map<String, dynamic>? metadata}): _metadata = metadata,super._();
+  const _UpdateOrganizationData({this.name, this.slug, this.logo,  Map<String, dynamic>? metadata}): _metadata = metadata,super._();
   factory _UpdateOrganizationData.fromJson(Map<String, dynamic> json) => _$UpdateOrganizationDataFromJson(json);
 
 @override final  String? name;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateOrganizationData&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.logo, logo) || other.logo == logo)&&const DeepCollectionEquality().equals(other._metadata, _metadata));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateOrganizationData&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.logo, logo) || other.logo == logo)&&const DeepCollectionEquality().equals(other.metadata, _metadata));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,slug,logo,const DeepCollectionEquality().hash(_metadata));
+int get hashCode {
+    return Object.hash(runtimeType,name,slug,logo,const DeepCollectionEquality().hash(_metadata));
+}
 
 @override
 String toString() {
-  return 'UpdateOrganizationData(name: $name, slug: $slug, logo: $logo, metadata: $metadata)';
+    return 'UpdateOrganizationData(name: $name, slug: $slug, logo: $logo, metadata: $metadata)';
 }
 
 

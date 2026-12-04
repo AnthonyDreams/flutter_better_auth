@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'better_error.dart';
@@ -9,6 +9,7 @@ part of 'better_error.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $BetterErrorCopyWith<BetterError> get copyWith => _$BetterErrorCopyWithImpl<Bett
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BetterError&&(identical(other.code, code) || other.code == code)&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&(identical(other.message, message) || other.message == message)&&(identical(other.stack, stack) || other.stack == stack));
+  final _this = this as BetterError;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BetterError&&(identical(other.code, _this.code) || other.code == _this.code)&&(identical(other.statusCode, _this.statusCode) || other.statusCode == _this.statusCode)&&(identical(other.message, _this.message) || other.message == _this.message)&&(identical(other.stack, _this.stack) || other.stack == _this.stack));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,code,statusCode,message,stack);
+int get hashCode {
+  final _this = this as BetterError;
+  return Object.hash(runtimeType,_this.code,_this.statusCode,_this.message,_this.stack);
+}
 
 @override
 String toString() {
-  return 'BetterError(code: $code, statusCode: $statusCode, message: $message, stack: $stack)';
+  final _this = this as BetterError;
+  return 'BetterError(code: ${_this.code}, statusCode: ${_this.statusCode}, message: ${_this.message}, stack: ${_this.stack})';
 }
 
 
@@ -66,7 +72,7 @@ class _$BetterErrorCopyWithImpl<$Res>
 /// Create a copy of BetterError
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? code = null,Object? statusCode = freezed,Object? message = null,Object? stack = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(BetterError(
 code: null == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
 as String,statusCode: freezed == statusCode ? _self.statusCode : statusCode // ignore: cast_nullable_to_non_nullable
 as int?,message: null == message ? _self.message : message // ignore: cast_nullable_to_non_nullable
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BetterError&&(identical(other.code, code) || other.code == code)&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&(identical(other.message, message) || other.message == message)&&(identical(other.stack, stack) || other.stack == stack));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BetterError&&(identical(other.code, code) || other.code == code)&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&(identical(other.message, message) || other.message == message)&&(identical(other.stack, stack) || other.stack == stack));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,code,statusCode,message,stack);
+int get hashCode {
+    return Object.hash(runtimeType,code,statusCode,message,stack);
+}
 
 @override
 String toString() {
-  return 'BetterError(code: $code, statusCode: $statusCode, message: $message, stack: $stack)';
+    return 'BetterError(code: $code, statusCode: $statusCode, message: $message, stack: $stack)';
 }
 
 

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_better_auth/core/api/better_auth_client.dart';
 import 'package:flutter_better_auth/presentation/better_auth_inherit.dart';
 

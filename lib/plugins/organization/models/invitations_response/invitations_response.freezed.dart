@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'invitations_response.dart';
@@ -9,6 +9,7 @@ part of 'invitations_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $InvitationsResponseCopyWith<InvitationsResponse> get copyWith => _$InvitationsR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InvitationsResponse&&const DeepCollectionEquality().equals(other.invitations, invitations));
+  final _this = this as InvitationsResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InvitationsResponse&&const DeepCollectionEquality().equals(other.invitations, _this.invitations));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(invitations));
+int get hashCode {
+  final _this = this as InvitationsResponse;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.invitations));
+}
 
 @override
 String toString() {
-  return 'InvitationsResponse(invitations: $invitations)';
+  final _this = this as InvitationsResponse;
+  return 'InvitationsResponse(invitations: ${_this.invitations})';
 }
 
 
@@ -66,7 +72,7 @@ class _$InvitationsResponseCopyWithImpl<$Res>
 /// Create a copy of InvitationsResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? invitations = null,}) {
-  return _then(_self.copyWith(
+  return _then(InvitationsResponse(
 invitations: null == invitations ? _self.invitations : invitations // ignore: cast_nullable_to_non_nullable
 as List<Invitation>,
   ));
@@ -209,7 +215,7 @@ return $default(_that.invitations);case _:
 @JsonSerializable()
 
 class _InvitationsResponse implements InvitationsResponse {
-  const _InvitationsResponse({required final  List<Invitation> invitations}): _invitations = invitations;
+  const _InvitationsResponse({required  List<Invitation> invitations}): _invitations = invitations;
   factory _InvitationsResponse.fromJson(Map<String, dynamic> json) => _$InvitationsResponseFromJson(json);
 
  final  List<Invitation> _invitations;
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationsResponse&&const DeepCollectionEquality().equals(other._invitations, _invitations));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationsResponse&&const DeepCollectionEquality().equals(other.invitations, _invitations));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_invitations));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_invitations));
+}
 
 @override
 String toString() {
-  return 'InvitationsResponse(invitations: $invitations)';
+    return 'InvitationsResponse(invitations: $invitations)';
 }
 
 

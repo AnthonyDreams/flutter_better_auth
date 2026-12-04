@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'upgrade_subscription_body.dart';
@@ -9,6 +9,7 @@ part of 'upgrade_subscription_body.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UpgradeSubscriptionBodyCopyWith<UpgradeSubscriptionBody> get copyWith => _$Upgr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpgradeSubscriptionBody&&(identical(other.plan, plan) || other.plan == plan)&&(identical(other.successUrl, successUrl) || other.successUrl == successUrl)&&(identical(other.cancelUrl, cancelUrl) || other.cancelUrl == cancelUrl)&&(identical(other.disableRedirect, disableRedirect) || other.disableRedirect == disableRedirect)&&(identical(other.annual, annual) || other.annual == annual)&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.subscriptionId, subscriptionId) || other.subscriptionId == subscriptionId)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&(identical(other.seats, seats) || other.seats == seats)&&(identical(other.returnUrl, returnUrl) || other.returnUrl == returnUrl));
+  final _this = this as UpgradeSubscriptionBody;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpgradeSubscriptionBody&&(identical(other.plan, _this.plan) || other.plan == _this.plan)&&(identical(other.successUrl, _this.successUrl) || other.successUrl == _this.successUrl)&&(identical(other.cancelUrl, _this.cancelUrl) || other.cancelUrl == _this.cancelUrl)&&(identical(other.disableRedirect, _this.disableRedirect) || other.disableRedirect == _this.disableRedirect)&&(identical(other.annual, _this.annual) || other.annual == _this.annual)&&(identical(other.referenceId, _this.referenceId) || other.referenceId == _this.referenceId)&&(identical(other.subscriptionId, _this.subscriptionId) || other.subscriptionId == _this.subscriptionId)&&(identical(other.metadata, _this.metadata) || other.metadata == _this.metadata)&&(identical(other.seats, _this.seats) || other.seats == _this.seats)&&(identical(other.returnUrl, _this.returnUrl) || other.returnUrl == _this.returnUrl));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,plan,successUrl,cancelUrl,disableRedirect,annual,referenceId,subscriptionId,metadata,seats,returnUrl);
+int get hashCode {
+  final _this = this as UpgradeSubscriptionBody;
+  return Object.hash(runtimeType,_this.plan,_this.successUrl,_this.cancelUrl,_this.disableRedirect,_this.annual,_this.referenceId,_this.subscriptionId,_this.metadata,_this.seats,_this.returnUrl);
+}
 
 @override
 String toString() {
-  return 'UpgradeSubscriptionBody(plan: $plan, successUrl: $successUrl, cancelUrl: $cancelUrl, disableRedirect: $disableRedirect, annual: $annual, referenceId: $referenceId, subscriptionId: $subscriptionId, metadata: $metadata, seats: $seats, returnUrl: $returnUrl)';
+  final _this = this as UpgradeSubscriptionBody;
+  return 'UpgradeSubscriptionBody(plan: ${_this.plan}, successUrl: ${_this.successUrl}, cancelUrl: ${_this.cancelUrl}, disableRedirect: ${_this.disableRedirect}, annual: ${_this.annual}, referenceId: ${_this.referenceId}, subscriptionId: ${_this.subscriptionId}, metadata: ${_this.metadata}, seats: ${_this.seats}, returnUrl: ${_this.returnUrl})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UpgradeSubscriptionBodyCopyWithImpl<$Res>
 /// Create a copy of UpgradeSubscriptionBody
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? plan = null,Object? successUrl = null,Object? cancelUrl = null,Object? disableRedirect = null,Object? annual = freezed,Object? referenceId = freezed,Object? subscriptionId = freezed,Object? metadata = freezed,Object? seats = freezed,Object? returnUrl = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UpgradeSubscriptionBody(
 plan: null == plan ? _self.plan : plan // ignore: cast_nullable_to_non_nullable
 as String,successUrl: null == successUrl ? _self.successUrl : successUrl // ignore: cast_nullable_to_non_nullable
 as String,cancelUrl: null == cancelUrl ? _self.cancelUrl : cancelUrl // ignore: cast_nullable_to_non_nullable
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpgradeSubscriptionBody&&(identical(other.plan, plan) || other.plan == plan)&&(identical(other.successUrl, successUrl) || other.successUrl == successUrl)&&(identical(other.cancelUrl, cancelUrl) || other.cancelUrl == cancelUrl)&&(identical(other.disableRedirect, disableRedirect) || other.disableRedirect == disableRedirect)&&(identical(other.annual, annual) || other.annual == annual)&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.subscriptionId, subscriptionId) || other.subscriptionId == subscriptionId)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&(identical(other.seats, seats) || other.seats == seats)&&(identical(other.returnUrl, returnUrl) || other.returnUrl == returnUrl));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpgradeSubscriptionBody&&(identical(other.plan, plan) || other.plan == plan)&&(identical(other.successUrl, successUrl) || other.successUrl == successUrl)&&(identical(other.cancelUrl, cancelUrl) || other.cancelUrl == cancelUrl)&&(identical(other.disableRedirect, disableRedirect) || other.disableRedirect == disableRedirect)&&(identical(other.annual, annual) || other.annual == annual)&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.subscriptionId, subscriptionId) || other.subscriptionId == subscriptionId)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&(identical(other.seats, seats) || other.seats == seats)&&(identical(other.returnUrl, returnUrl) || other.returnUrl == returnUrl));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,plan,successUrl,cancelUrl,disableRedirect,annual,referenceId,subscriptionId,metadata,seats,returnUrl);
+int get hashCode {
+    return Object.hash(runtimeType,plan,successUrl,cancelUrl,disableRedirect,annual,referenceId,subscriptionId,metadata,seats,returnUrl);
+}
 
 @override
 String toString() {
-  return 'UpgradeSubscriptionBody(plan: $plan, successUrl: $successUrl, cancelUrl: $cancelUrl, disableRedirect: $disableRedirect, annual: $annual, referenceId: $referenceId, subscriptionId: $subscriptionId, metadata: $metadata, seats: $seats, returnUrl: $returnUrl)';
+    return 'UpgradeSubscriptionBody(plan: $plan, successUrl: $successUrl, cancelUrl: $cancelUrl, disableRedirect: $disableRedirect, annual: $annual, referenceId: $referenceId, subscriptionId: $subscriptionId, metadata: $metadata, seats: $seats, returnUrl: $returnUrl)';
 }
 
 

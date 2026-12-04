@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'restore_subscription_body.dart';
@@ -9,6 +9,7 @@ part of 'restore_subscription_body.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RestoreSubscriptionBodyCopyWith<RestoreSubscriptionBody> get copyWith => _$Rest
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RestoreSubscriptionBody&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.subscriptionId, subscriptionId) || other.subscriptionId == subscriptionId));
+  final _this = this as RestoreSubscriptionBody;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RestoreSubscriptionBody&&(identical(other.referenceId, _this.referenceId) || other.referenceId == _this.referenceId)&&(identical(other.subscriptionId, _this.subscriptionId) || other.subscriptionId == _this.subscriptionId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,referenceId,subscriptionId);
+int get hashCode {
+  final _this = this as RestoreSubscriptionBody;
+  return Object.hash(runtimeType,_this.referenceId,_this.subscriptionId);
+}
 
 @override
 String toString() {
-  return 'RestoreSubscriptionBody(referenceId: $referenceId, subscriptionId: $subscriptionId)';
+  final _this = this as RestoreSubscriptionBody;
+  return 'RestoreSubscriptionBody(referenceId: ${_this.referenceId}, subscriptionId: ${_this.subscriptionId})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RestoreSubscriptionBodyCopyWithImpl<$Res>
 /// Create a copy of RestoreSubscriptionBody
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? referenceId = freezed,Object? subscriptionId = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RestoreSubscriptionBody(
 referenceId: freezed == referenceId ? _self.referenceId : referenceId // ignore: cast_nullable_to_non_nullable
 as String?,subscriptionId: freezed == subscriptionId ? _self.subscriptionId : subscriptionId // ignore: cast_nullable_to_non_nullable
 as String?,
@@ -229,16 +235,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RestoreSubscriptionBody&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.subscriptionId, subscriptionId) || other.subscriptionId == subscriptionId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RestoreSubscriptionBody&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.subscriptionId, subscriptionId) || other.subscriptionId == subscriptionId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,referenceId,subscriptionId);
+int get hashCode {
+    return Object.hash(runtimeType,referenceId,subscriptionId);
+}
 
 @override
 String toString() {
-  return 'RestoreSubscriptionBody(referenceId: $referenceId, subscriptionId: $subscriptionId)';
+    return 'RestoreSubscriptionBody(referenceId: $referenceId, subscriptionId: $subscriptionId)';
 }
 
 
